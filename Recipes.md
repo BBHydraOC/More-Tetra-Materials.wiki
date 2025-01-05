@@ -8,6 +8,7 @@ Lightning Fusion:
   Soul Quartz is made with Sculk and Quartz on a soul sand block, or rarely from nether geodes
   Soul Steel is made with Iron Ingot and Soul Sand on a Soul Quartz Block
   lightning can be natural or created with a channeling trident, may add a lightning machine later for fun, idk.
+  All items become fireproof if a craft is done
 
 Soul Quartz prior to crafting
 
