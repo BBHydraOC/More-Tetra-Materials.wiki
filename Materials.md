@@ -1,4 +1,4 @@
-* Mithril:
+Mithril:
 *   Requires a Netherite pickaxe to mine
 *   Requires a Netherite Hammer or greater to make into tools.
 *   Requires a Maxed Forge Hammer to make into a hammer. (forge hammer with 2 combustion chambers)
