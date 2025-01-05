@@ -1,6 +1,6 @@
 This is the wiki for the More Tetra Materials mod.
 
-Materials: <Link goes here>
+[Materials](https://github.com/HydraOC/More-Tetra-Materials/wiki/Materials)
 
-Tiers: <Link goes here>
+Recipes: <Link goes here>
 
