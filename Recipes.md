@@ -10,6 +10,7 @@ Lightning Fusion:
   lightning can be natural or created with a channeling trident, may add a lightning machine later for fun, idk.
 
 Soul Quartz prior to crafting
+
 ![Screenshot 2025-01-05 100814](https://github.com/user-attachments/assets/2e287c9e-03fa-4482-a7f5-cc1b6e34e380)
 
 Soul Quartz after crafting.
